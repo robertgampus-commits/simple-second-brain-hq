@@ -1,0 +1,21 @@
+# Secrets & Zugangsdaten (HQ & alle Projekte)
+**/Sicherheit/Secrets_Vault.md
+**/.env
+**/.env.local
+*.key
+*.pem
+*.pfx
+
+# Generierte Build-Artefakte (jederzeit per Skript neu baubar)
+WIKI/index.html
+
+# Abhängigkeiten, Caches & OS-Dateien
+**/node_modules/
+**/__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
+desktop.ini
+*.blend1
+*.blend2
+

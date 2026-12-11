@@ -1,0 +1,19 @@
+# Secrets & Zugangsdaten
+Sicherheit/Secrets_Vault.md
+*.env
+*.env.local
+*.key
+*.pem
+*.pfx
+
+# Temporäre Daten & OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Python / Blender Caches
+__pycache__/
+*.pyc
+*.blend1
+*.blend2
+.bridge_output.log
