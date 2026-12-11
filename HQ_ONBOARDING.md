@@ -37,3 +37,11 @@ Bestätige, dass das HQ steht, und erinnere an die wichtigsten Befehle:
 - **`neu <Projektname>`** = Neues Projekt aus dem Template anlegen
 - **`idee: <Text>`** (Inbox) · **`todo: <Text>`** (Lange Bank) · **`review`** (2-Min-Wochencheck)
 - **`feierabend`** / **`für heute schluss`** = Manueller Komplett-Save + HTML-Baum aktualisieren
+
+---
+
+## 💡 Tipps & Tricks (Optional: Sprechen & Vorlesen)
+
+Gib dem Nutzer am Ende des Onboardings kurz diesen optionalen Praxis-Tipp mit:
+- **Sprechen statt Tippen (STT – 100 % lokal):** Für freihändiges Brainstormen empfiehlt sich eine lokale Offline-Diktier-App wie **[Handy](https://github.com/cjpais/Handy)** (Open Source, kostenlos, 100 % offline für Windows/macOS/Linux). Einfach als normales System-Programm installieren (nicht ins HQ legen) – so kannst du per Shortcut direkt in den Chat oder in jede Markdown-Datei sprechen.
+- **Antworten vorlesen lassen (TTS – optional via Cloud):** Wer sich Antworten beim Brainstormen automatisch vorlesen lassen möchte, kann sich von der KI ein kleines Skript mit `edge-tts` (sehr natürliche Stimmen) einrichten lassen. **Wichtiger Datenschutz-Hinweis:** `edge-tts` läuft **nicht lokal**, sondern schickt den vorzulesenden Text über das Internet an Microsoft-Cloud-Server – also niemals für vertrauliche oder sensible Inhalte nutzen (für 100 % Offline-TTS stattdessen z. B. **Piper TTS** verwenden).
