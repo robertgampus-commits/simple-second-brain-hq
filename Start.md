@@ -13,6 +13,7 @@
 | **`hallo`** / **`start`** / **`hq`** | Normaler Start: Kurze Begrüßung, Stand vom letzten Mal (`FOKUS.md`) + Überblick über `INBOX.md` & `TODO.md`. |
 | **`weiter`** / **`weitermachen`** | Direkt-Start ins zuletzt aktive Fokus-Projekt + nur 1-Zeilen-Kurzcheck zu `INBOX.md` / `TODO.md`. |
 | **`weiter mit <Projekt>`** | Springt direkt ins gewünschte Zielprojekt (3-Dateien-Startregel, alle anderen Projekte bleiben zu). |
+| **`sparring`** / **`plaudern`** | Freier Denk- & Plauder-Modus ohne Projekt-Druck (Roh-Log in `CHATS/`, gute Erkenntnisse auf Wunsch als Essenz ins `WIKI/`). |
 | **`neu <Projektname>`** | Kopiert `_PROJEKT_TEMPLATE/` nach `PROJEKTE/<Projektname>/`, trägt es hier ein & startet das Onboarding. |
 | **`idee: <Text>`** | Legt einen frischen Eingang in `INBOX.md` ab (zeitnah wegsortieren). |
 | **`todo: <Text>`** | Parkt ein späteres Vorhaben auf der langen Bank in `TODO.md`. |
