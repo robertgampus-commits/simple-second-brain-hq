@@ -33,6 +33,10 @@ Most 2nd-brain and AI setups drown in their own complexity: nested databases, do
 | **👤 `USER.md` & ✨ `SOUL.md`** | Max ~30 lines each for your working style, no-gos, and your AI partner's tone (pragmatic sparring partner instead of a yes-man). |
 | **🧬 `_PROJEKT_TEMPLATE/`** | Built-in project template with a 5-question onboarding flow, decision log, and `.gitignore`-protected `Sicherheit/` folder. |
 
+### 🧩 Official Add-on Modules
+- **Writing a Novel, Series, Non-Fiction Book, Screenplay, or Stage Play?**  
+  Plug in our dedicated sister blueprint **[`simple-author-hq`](https://github.com/robertgampus-commits/simple-author-hq)** directly into `PROJEKTE/<BookTitle>/` — 100% compatible with this HQ (zero-ballast 5-track onboarding, Series Bible & Canon Sync, 0-token Style Loupe, `.fountain` & publisher `.docx` export).
+
 ### 🚀 Quick Start (3 Steps)
 
 > **Language note:** The internal template files and shortcuts are currently in **German** — your AI agent can localize them into **English (or any other language)** automatically during step 3.
@@ -80,6 +84,10 @@ Viele 2nd-Brain- und KI-Workflows ersticken an ihrem eigenen Overhead: verschach
 | **👤 `USER.md` & ✨ `SOUL.md`** | Je max. 25–30 Zeilen für deinen Arbeitsstil, No-Gos und die Haltung deines KI-Partners (pragmatisches Korrektiv statt Jasager). |
 | **🧬 `_PROJEKT_TEMPLATE/`** | Eingebaute Vorlage für jedes neue Projekt inkl. 5-Fragen-Onboarding, Entscheidungslog und geschütztem `Sicherheit/`-Ordner. |
 
+### 🧩 Offizielle Erweiterungs-Module
+- **Du schreibst einen Roman, eine Serie, ein Sachbuch, ein Bühnenstück oder Drehbuch?**  
+  Hol dir das passende Schwester-Modul **[`simple-author-hq`](https://github.com/robertgampus-commits/simple-author-hq)** direkt als Projekt nach `PROJEKTE/<Buchtitel>/` – 100 % kompatibel mit diesem HQ (ballastfreie 5er-Format-Weiche, Bibel & Kanon-Sync, 0-Token-Stil-Lupe, `.fountain` & Verlags-`.docx`-Export).
+
 ### 🚀 In 3 Schritten starten
 
 1. **Vorlage holen:** Klicke oben auf **„Use this template“** (oder klone das Repo per `git clone`) und nenne den Ordner lokal z. B. `MEIN_HQ`.
@@ -126,5 +134,5 @@ MEIN_HQ/
 
 ## 📜 Changelog & License
 
-- **Changelog:** [CHANGELOG.md](CHANGELOG.md) (current: v2.11)
+- **Changelog:** [CHANGELOG.md](CHANGELOG.md) (current: v2.12)
 - **License:** [MIT License](LICENSE) – free to use, adapt, and share.

@@ -17,7 +17,8 @@ Dieses Template (`0815`) ist ein schlüsselfertiges, **maximal token-effizientes
 Falls der User die Eckdaten nicht bereits im Start-Prompt mitgegeben hat, stelle ihm direkt diese **5 fokussierten Kernfragen**:
 
 1. **🏁 Das Endergebnis (Definition of Done):**  
-   *Was genau soll am Ende existieren?* (z. B. eine funktionierende Web-App, ein Buch/Konzept, ein Businessplan, ein Kreativ-/3D-Projekt oder ein strukturiertes Privatvorhaben). Woran erkennen wir, dass es fertig ist?
+   *Was genau soll am Ende existieren?* (z. B. eine funktionierende Web-App, ein Buch/Konzept, ein Businessplan, ein Kreativ-/3D-Projekt oder ein strukturiertes Privatvorhaben). Woran erkennen wir, dass es fertig ist?  
+   *(KI-Hinweis: Falls der Nutzer einen Roman, eine Buch-/Hörbuchserie, ein Sachbuch oder ein Bühnenstück/Drehbuch starten möchte, biete kurz an, statt dieses Standard-Templates direkt das offizielle Autoren-Modul [`simple-author-hq`](https://github.com/robertgampus-commits/simple-author-hq) in diesen Projektordner zu laden.)*
 2. **🎨 Stil, Tonalität & Ästhetik *(optional, falls kreativ/visuell)*:**  
    *Welche Sprache, Tonalität oder visuelle Richtung sprechen wir?* (z. B. sachlich-klar, minimalistischer Dark-Mode, Roman-Stil, bestimmter Look). Gibt es 1–2 Referenzen? *(Bei reinen Technik-/Orga-Projekten einfach überspringen.)*
 3. **🛠️ Werkzeuge & Arbeitsteilung:**  

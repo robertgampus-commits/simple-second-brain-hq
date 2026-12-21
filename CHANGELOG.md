@@ -1,5 +1,9 @@
 # 📜 CHANGELOG – Simple 2nd Brain & Projekt-HQ
 
+## v2.12 – Offizielles Erweiterungs-Modul: `simple-author-hq`
+- **Schwester-Modul für Autoren verlinkt:** Neue Sektion *„Official Add-on Modules / Offizielle Erweiterungs-Module“* in `README.md` (EN & DE) mit Direktlink zum eigenständigen, 100 % `0815`-kompatiblen Autoren-Blueprint [`simple-author-hq`](https://github.com/robertgampus-commits/simple-author-hq).
+- **Kontext-Weiche im Onboarding:** `HQ_ONBOARDING.md` (`Tipps & Tricks`) und `_PROJEKT_TEMPLATE/ONBOARDING.md` (Frage 1) weisen Autoren gezielt auf das Modul inkl. 1-Satz-How-to hin, ohne Nicht-Autoren mit Ballast zu belasten.
+
 ## v2.11 – GitHub-Release & Rebrand (`simple-second-brain-hq`)
 - **Neuer Name & klare Positionierung:** Umbenennung von `PROJEKT_HQ_0815` zu **`Simple 2nd Brain & Projekt-HQ`** (`simple-second-brain-hq`) als schlanker, klarschrift-basierter Gegenspieler zu überzüchteten 2nd-Brain-Systemen.
 - **GitHub-fertige `README.md` & MIT-Lizenz:** Komplett überarbeitete Startseite (Warum-Intro, Feature-Tabelle, 3-Schritte-Schnellstart, Ordnerstruktur, 5 goldene Regeln, englisches TL;DR) sowie neue `LICENSE` (MIT).
