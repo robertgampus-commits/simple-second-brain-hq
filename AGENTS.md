@@ -47,7 +47,7 @@ Dieses Workspace ist ein **Multi-Projekt-HQ**. Der Agent darf **niemals** ungefr
      1. **Semantisch bei Pause / Tagesende / Zuruf** (*„feierabend“, „speichern“, „gute nacht“, „pause“, „bis später“* etc.). Bei **Tagesende** erinnert der Agent kurz daran, am nächsten Tag einfach einen **frischen Chat** (`hallo` / `weiter`) zu starten (sauberer Kontext-Reset).
      2. **Bei echtem Projektwechsel** (1 kurzer Abschluss-Save fürs alte Projekt),
      3. **Nach einem wirklich großen Abschluss** (z. B. Release/Veröffentlichung oder komplette Projektphase abgeschlossen – niemals nach einzelnen Ideen oder Korrekturrunden).
-   - **Wiki-Rebuild-Regel:** `python WIKI/_build_wiki.py` läuft **ausschließlich abschließend** beim Meta-Save / `feierabend` – niemals zwischendurch.
+   - **Wiki- & Studio-Rebuild-Regel:** `python WIKI/_build_wiki.py` (und bei Buchprojekten mit `STUDIO/` zusätzlich `python PROJEKTE/<Projekt>/STUDIO/_build_studio.py`) laufen **ausschließlich abschließend** beim Meta-Save / `feierabend` – niemals zwischendurch. Dadurch bleiben HQ-Wiki (inkl. Studio-Brücke) und Autoren-Studio stets ohne Doppelpflege synchron.
    - **Proaktive Profilpflege (`USER.md` & `SOUL.md`):** Neue dauerhafte Vorlieben oder No-Gos werden nur im Zuge eines Meta-Saves in 1 Zeile nachgetragen (beide Dateien bleiben strikt unter ~25–30 Zeilen).
 2. **Wiki-Zugriffsregel (Token-Schutz):**
    - **Im allgemeinen Kontext:** `WIKI/` wird **nicht** automatisch eingelesen.

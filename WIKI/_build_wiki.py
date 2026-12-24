@@ -216,6 +216,19 @@ def build_tree() -> tuple[dict, list[dict], dict[str, dict]]:
             if pdir.name in IGNORE_DIRS or pdir.name.startswith("."):
                 continue
             p_children = scan_folder(pdir, f"PROJEKTE/{pdir.name}", docs, depth=0, max_depth=4, include_json=False)
+            studio_file = pdir / "STUDIO" / "index.html"
+            if studio_file.exists():
+                studio_href = f"../PROJEKTE/{pdir.name}/STUDIO/index.html"
+                for d_id, d_obj in docs.items():
+                    if d_id.startswith(f"PROJEKTE/{pdir.name}/"):
+                        d_obj["studio_url"] = studio_href
+                p_children.insert(0, {
+                    "type": "extlink",
+                    "id": f"studio::{pdir.name}",
+                    "label": "🖥️ Autoren-Studio öffnen",
+                    "title": f"Autoren-Studio von {pdir.name} im neuen Tab öffnen",
+                    "href": studio_href,
+                })
             if not p_children:
                 # Leerer/reiner Code-Ordner ohne .md -> Info-Knoten anlegen, damit Projekt trotzdem im Baum erscheint
                 pid = f"PROJEKTE/{pdir.name}/_info"
@@ -460,6 +473,7 @@ function renderMarkdown(md) {
 
 function countFiles(node) {
   if (node.type === "file") return 1;
+  if (node.type === "extlink") return 0;
   return (node.children || []).reduce((acc, c) => acc + countFiles(c), 0);
 }
 
@@ -467,7 +481,9 @@ function filterNodes(nodes, q) {
   if (!q) return nodes;
   const out = [];
   for (const n of nodes) {
-    if (n.type === "file") {
+    if (n.type === "extlink") {
+      if ((n.label + " " + (n.title || "")).toLowerCase().includes(q)) out.push(n);
+    } else if (n.type === "file") {
       const doc = DATA.docs[n.id];
       const hay = (n.label + " " + (doc ? doc.title + " " + doc.breadcrumb + " " + doc.content : "")).toLowerCase();
       if (hay.includes(q)) out.push(n);
@@ -483,7 +499,19 @@ function renderNodes(nodes, container) {
   nodes.forEach(n => {
     const wrap = document.createElement("div");
     wrap.className = "tree-node";
-    if (n.type === "folder") {
+    if (n.type === "extlink") {
+      const a = document.createElement("a");
+      a.className = "tree-row";
+      a.href = n.href;
+      a.target = "_blank";
+      a.rel = "noopener";
+      a.style.textDecoration = "none";
+      a.style.color = "var(--accent)";
+      a.style.fontWeight = "600";
+      a.title = n.title || n.label;
+      a.innerHTML = `<span class="chevron">↗</span><span class="node-label">${esc(n.label)}</span>`;
+      wrap.appendChild(a);
+    } else if (n.type === "folder") {
       const isOpen = query ? true : !!openState[n.id];
       const btn = document.createElement("button");
       btn.className = "tree-row folder-row";
@@ -537,7 +565,8 @@ function renderDoc() {
   }
   const tagsHtml = (doc.tags || []).map(t => `<span class="pill">#${esc(t)}</span>`).join("");
   const ext = doc.url ? ` · <a href="${esc(doc.url)}" target="_blank" rel="noopener">Original ↗</a>` : "";
-  bar.innerHTML = `<span>📍 ${esc(doc.breadcrumb)}${ext}</span>${tagsHtml}`;
+  const studioBtn = doc.studio_url ? ` <a href="${esc(doc.studio_url)}" target="_blank" rel="noopener" class="icon-btn" style="text-decoration:none;margin-left:auto;color:var(--accent);border-color:var(--accent);">🖥️ Autoren-Studio öffnen ↗</a>` : "";
+  bar.innerHTML = `<span>📍 ${esc(doc.breadcrumb)}${ext}</span>${tagsHtml}${studioBtn}`;
   const hasH1 = /^#\s+/m.test(doc.content);
   view.innerHTML = (hasH1 ? "" : `<h1>${esc(doc.title)}</h1>`) + renderMarkdown(doc.content);
 }
