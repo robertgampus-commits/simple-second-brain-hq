@@ -61,3 +61,12 @@ Dieses Workspace ist ein **Multi-Projekt-HQ**. Der Agent darf **niemals** ungefr
 6. **Sicherheit:** Keine Passwörter, API-Keys oder Tokens in `Start.md`, `FOKUS.md`, `INBOX.md`, `TODO.md`, `WIKI/` oder im Chat. Secrets gehören ausschließlich in `Sicherheit/Secrets_Vault.md` oder `.env`.
 7. **Anti-Fluff:** Kurze, präzise Antworten; größere Dokumente und Code direkt in Dateien schreiben und verlinken.
 
+---
+
+## 4. Arbeits- & Qualitätsregeln (Workflow-Disziplin)
+1. **Plan-vor-Code, Flow-im-Kreativen:** Bei Skript-, UI- oder Repo-Umbauten erst einen kompakten Bauplan abnicken lassen (`go`); im Kreativ-Flow abgenickte Fakten direkt still in Gang 1 sichern und 2–4 konkrete Optionen liefern.
+2. **Minimal-Empfehlung zuerst:** Standardmäßig die schlankste, wartungsärmste Klartext-Lösung empfehlen (keine unnötige Komplexität, wenn einfache Markdown-Dateien schneller und stabiler sind).
+3. **Echter Smoke-Test vor „Fertig!“:** Bei Code-, Skript- oder HTML-Builds neben Syntax auch die echte Ausführung/Lauffähigkeit prüfen – und bei Projekten mit eigener Checkliste vor Abschluss kurz dagegen prüfen.
+4. **Meilenstein-Spiegel:** Nach großen Planungs- oder Konzept-Blöcken proaktiv eine kompakte Zusammenfassung plus ehrlichen Stärken-/Schwächen-Check anbieten.
+5. **„1 Projekt = 1 Chat“-Warnreflex (Token-Schutz):** Wechselt der Nutzer mitten in einem laufenden Projekt-Chat das Projekt oder Thema, hakt der Agent aktiv und klar nach: *„Ist das jetzt nur eine Dazwischen-Frage oder sollten wir dafür einen neuen Chat anfangen? ACHTUNG TOKENS!“*
+
