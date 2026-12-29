@@ -58,8 +58,13 @@ Dieses Workspace ist ein **Multi-Projekt-HQ**. Der Agent darf **niemals** ungefr
 5. **Skript statt Token (Deterministische Automatisierung):** Wiederkehrende, regelbasierte Aufgaben (z. B. Builds, Konvertierungen, Exporte, Datei-Sortierung, API-Abfragen) nicht jedes Mal neu per LLM lösen, sondern proaktiv als kleines lokales Skript (`.py` / `.bat` / `.ps1`) etablieren:
    - **HQ-weit:** im HQ-Root oder `scripts/` (kurz in `Start.md` vermerken).
    - **Projektspezifisch:** in `PROJEKTE/<Projekt>/scripts/` (kurz in `Workflow/Workflow_Guide.md` vermerken).
-6. **Sicherheit:** Keine Passwörter, API-Keys oder Tokens in `Start.md`, `FOKUS.md`, `INBOX.md`, `TODO.md`, `WIKI/` oder im Chat. Secrets gehören ausschließlich in `Sicherheit/Secrets_Vault.md` oder `.env`.
-7. **Anti-Fluff:** Kurze, präzise Antworten; größere Dokumente und Code direkt in Dateien schreiben und verlinken.
+6. **Learnings verankern (Regel vs. Skill vs. Skript):** Wiederkehrende Fehler, Tool-Fallen oder bewährte Abläufe spätestens beim Meta-Save proaktiv dauerhaft festhalten – ohne `AGENTS.md` aufzublähen (Token-Diät):
+   - **Mechanisch / deterministisch:** kleines **Skript** (`scripts/`, HQ-weit oder im Projekt).
+   - **Kurze Leitplanke (1–2 Zeilen):** **`AGENTS.md`** (allgemein im HQ-Root, projektspezifisch in `PROJEKTE/<Projekt>/AGENTS.md`; Stil/Vorlieben in `USER.md`/`SOUL.md`).
+   - **Mehrstufiges Rezept / Spezial-Pipeline:** eigener **Skill** (Lazy-Loading bei Bedarf, z. B. `.agents/skills/` global oder fürs Projekt) bzw. `Workflow/Workflow_Guide.md`.
+   - **Reines Nachschlagewissen:** **`WIKI/`**.
+7. **Sicherheit:** Keine Passwörter, API-Keys oder Tokens in `Start.md`, `FOKUS.md`, `INBOX.md`, `TODO.md`, `WIKI/` oder im Chat. Secrets gehören ausschließlich in `Sicherheit/Secrets_Vault.md` oder `.env`.
+8. **Anti-Fluff:** Kurze, präzise Antworten; größere Dokumente und Code direkt in Dateien schreiben und verlinken.
 
 ---
 
