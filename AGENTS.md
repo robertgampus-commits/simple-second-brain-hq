@@ -16,8 +16,8 @@ Dieses Workspace ist ein **Multi-Projekt-HQ**. Der Agent darf **niemals** ungefr
 2. Bestimme das Zielprojekt (bei `"weiter"` ohne Namen: das unter **`Zuletzt aktiv:`** in `FOKUS.md` genannte Projekt – falls leer, das oberste Fokus-Projekt; sonst das explizit genannte Projekt).
 3. Wende die **3-Dateien-Startregel** innerhalb dieses Projekts an:
    1. `PROJEKTE/<Projekt>/Start.md`
-   2. `PROJEKTE/<Projekt>/Projekt/Aktueller_Status.md`
-   3. Nur das **neueste** Logfile in `PROJEKTE/<Projekt>/Log/`
+   2. `PROJEKTE/<Projekt>/Projekt/Aktueller_Status.md` *(bei Projekten mit Spuren-Weiche in `Start.md`: nur `Status_<Spur>.md`, bei Unklarheit 1-zeilig nachfragen)*
+   3. Nur das **neueste** Logfile in `PROJEKTE/<Projekt>/Log/` *(bzw. `Log/<Spur>/`)*
 4. Folge ab sofort der projektinternen `AGENTS.md` und starte ohne Umwege in die Arbeit.
 
 ---
@@ -49,6 +49,7 @@ Dieses Workspace ist ein **Multi-Projekt-HQ**. Der Agent darf **niemals** ungefr
      3. **Nach einem wirklich großen Abschluss** (z. B. Release/Veröffentlichung oder komplette Projektphase abgeschlossen – niemals nach einzelnen Ideen oder Korrekturrunden).
    - **Wiki- & Studio-Rebuild-Regel:** `python WIKI/_build_wiki.py` (und bei Buchprojekten mit `STUDIO/` zusätzlich `python PROJEKTE/<Projekt>/STUDIO/_build_studio.py`) laufen **ausschließlich abschließend** beim Meta-Save / `feierabend` – niemals zwischendurch. Dadurch bleiben HQ-Wiki (inkl. Studio-Brücke) und Autoren-Studio stets ohne Doppelpflege synchron.
    - **Proaktive Profilpflege (`USER.md` & `SOUL.md`):** Neue dauerhafte Vorlieben oder No-Gos werden nur im Zuge eines Meta-Saves in 1 Zeile nachgetragen (beide Dateien bleiben strikt unter ~25–30 Zeilen).
+   - **Status-Diät (automatisch) & Spuren-Weiche (auf `go`):** `Aktueller_Status.md` / `Status_<Spur>.md` bleibt unter **~80 Zeilen (~5 KB)** – ältere Meilensteine schiebt der Agent beim Meta-Save **automatisch** und verlustfrei nach `Archiv/Status_Chronik.md`. Zeigt ein Projekt 2+ scharf getrennte, wiederkehrende Arbeitswelten mit gemeinsamem Kanon (ab ~3 Sessions, z. B. Text vs. 3D/Code), schlägt der Agent beim Meta-Save/`review` in 1 Satz vor, Status, Entscheidungen, Workflow & Logs in benannte Spuren (`Status_<Spur>.md`, `Log/<Spur>/`) zu trennen – Umbau erst nach Nutzer-**`go`**.
 2. **Wiki-Zugriffsregel (Token-Schutz):**
    - **Im allgemeinen Kontext:** `WIKI/` wird **nicht** automatisch eingelesen.
    - **Auf Zuruf & bei diffusen Fragen:** Der Agent darf jederzeit gezielt in `WIKI/_INDEX.md` und `WIKI/*.md` recherchieren. Bei offenen/diffusen Fragen (*„Hatten wir mal was zu …?“*) prüft er **zuerst** `WIKI/_INDEX.md` (kuratierte, rauschfreie Essenz) und macht konkrete Vorschläge – erst bei Bedarf oder Zitat-Suche schaut er in `CHATS/_INDEX.md`.
